@@ -1,6 +1,6 @@
 # LocalAgentOS v0.1.0 Developer Preview
 
-**Release state: prepared for review; not published.**
+**Developer Preview · Public source repository**
 
 LocalAgentOS is a local-first command-line runtime for one persistent
 assistant. It keeps assistant identity, local conversation history, confirmed
@@ -34,10 +34,9 @@ files are local plaintext. Workspace secret filtering is heuristic and may
 miss sensitive content. Pulse validates bounded structure and read-back, not
 semantic truth.
 
-The publication tree contains no LocalAgentOS identity artwork. Apache-2.0
+The approved standalone LA monogram identifies the project. Apache-2.0
 does not grant trademark rights. See
 [`docs/third-party-notices.md`](docs/third-party-notices.md) for attribution
 and reporting status.
 
-The npm package remains marked `private: true`. This prepared release does not
-announce GitHub publication or authorize npm publication.
+The npm package remains marked `private: true`. Source distribution is through GitHub; npm publication remains disabled.
