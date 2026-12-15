@@ -1,15 +1,8 @@
 # Security policy
 
-## Reporting status
+## Report a vulnerability
 
-The repository is currently private and no external vulnerability-reporting
-channel is enabled. After the repository becomes public, maintainers intend to
-enable [GitHub private vulnerability reporting](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/configure-vulnerability-reporting/configure-for-a-repository)
-and verify that reports reach a monitored maintainer. GitHub documents this
-feature for public repositories; it is not enabled by this file or by
-repository creation. Until it is enabled and verified, no private reporting
-route is published. Do not put sensitive details in public issues or
-discussions. This document does not provide a security contact address.
+Use [GitHub private vulnerability reporting](https://github.com/LocalAgentOS/localagentos/security/advisories/new) to submit security issues confidentially. Private vulnerability reporting is enabled. Maintainer notification delivery has not yet been independently tested. Do not post sensitive details in public issues or discussions.
 
 This document describes the shipped preview's security behavior and
 limitations. It is not a penetration test or security certification.
