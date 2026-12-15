@@ -4,7 +4,7 @@
 
 This record distinguishes the synthetic regression suite from live inference.
 Qualification was performed on Linux with Node.js 24.19.0. macOS and Windows
-remain untested. No public package upload or publication occurred.
+remain untested. No package upload or public publication occurred during qualification.
 
 On 2026-12-15, the post-remediation candidate was live-qualified using the
 dedicated loopback llama.cpp endpoint `http://127.0.0.1:18084/v1`. The server
@@ -77,7 +77,4 @@ not semantic truth. Live SearXNG behavior, macOS, Windows, other providers, and
 other models were not qualified. The operator has authorized Apache-2.0 for
 the software source and documentation. The project uses LocalAgentOS as its
 identity and names no legal entity or individual copyright holder. Branding
-and non-code artwork are excluded from this publication tree. GitHub private
-vulnerability reporting and conduct-enforcement routes remain unconfigured;
-public release and contribution intake require those remaining operational
-steps.
+and non-code artwork are excluded from this publication tree. GitHub private vulnerability reporting is now enabled. Conduct-reporting arrangements and verification of report delivery remain pending.
