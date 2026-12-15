@@ -76,5 +76,4 @@ power-loss durability; Pulse checks bounded structure and Archive read-back,
 not semantic truth. Live SearXNG behavior, macOS, Windows, other providers, and
 other models were not qualified. The operator has authorized Apache-2.0 for
 the software source and documentation. The project uses LocalAgentOS as its
-identity and names no legal entity or individual copyright holder. Branding
-and non-code artwork are excluded from this publication tree. GitHub private vulnerability reporting is now enabled. Conduct-reporting arrangements and verification of report delivery remain pending.
+identity and names no legal entity or individual copyright holder. The qualification candidate excluded branding and non-code artwork; the approved standalone monogram was added subsequently. GitHub private vulnerability reporting is now enabled. Conduct-reporting arrangements and verification of report delivery remain pending.
