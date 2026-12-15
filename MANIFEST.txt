@@ -17,6 +17,7 @@ ROADMAP.md
 SECURITY.md
 config/example.json
 docs/architecture.md
+docs/assets/logo.svg
 docs/component-inventory.md
 docs/installation.md
 docs/maintainers.md
