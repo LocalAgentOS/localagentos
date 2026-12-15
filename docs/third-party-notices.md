@@ -21,7 +21,7 @@ individual copyright holder. No copyright-holder line has been invented.
   are external products or artifacts. No binaries, model weights, or source
   for those projects are included. Names identify external software only; no
   affiliation or endorsement is claimed.
-- The candidate contains no Git history. Static inspection found no vendored
+- The publication candidate excluded private development history. Static inspection found no vendored
   third-party source or additional package manifests. This review does not
   independently establish authorship of every pre-existing source or
   documentation file.
@@ -34,7 +34,5 @@ social-preview artwork, or the historical terminal illustration without
 separate rights and provenance review. The original assets remain outside this
 tree and unchanged, including their embedded provenance metadata.
 
-No trademark clearance or endorsement permission is claimed. Public
-vulnerability reporting and conduct-enforcement routes are also not yet
-configured; see [`SECURITY.md`](../SECURITY.md) and
+No trademark clearance or endorsement permission is claimed. Private vulnerability reporting is enabled; conduct-enforcement arrangements are still pending. see [`SECURITY.md`](../SECURITY.md) and
 [`CODE_OF_CONDUCT.md`](../CODE_OF_CONDUCT.md).
