@@ -1,0 +1,31 @@
+{
+  "assistant": {
+    "name": "Atlas",
+    "personality": "clear, thoughtful, and concise"
+  },
+  "provider": {
+    "type": "llama.cpp",
+    "baseUrl": "http://127.0.0.1:8080/v1",
+    "model": "local-model"
+  },
+  "modelProfile": {
+    "id": "generic",
+    "contextTokens": 8192,
+    "contextSafetyTokens": 512,
+    "maxOutputTokens": 1536,
+    "sampling": {
+      "temperature": 0.7,
+      "topP": 0.8
+    },
+    "thinking": null,
+    "toolCalling": true
+  },
+  "webSearch": {
+    "enabled": false,
+    "endpoint": "http://127.0.0.1:8888"
+  },
+  "workspaceRoots": [],
+  "limits": {
+    "maxToolRounds": 6
+  }
+}

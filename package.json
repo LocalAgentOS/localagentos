@@ -1,0 +1,21 @@
+{
+  "name": "localagentos",
+  "version": "0.1.0",
+  "private": true,
+  "author": "LocalAgentOS",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LocalAgentOS/localagentos.git"
+  },
+  "homepage": "https://github.com/LocalAgentOS/localagentos#readme",
+  "type": "module",
+  "description": "A local-first CLI runtime for a persistent assistant with bounded tools and explicit authorization.",
+  "engines": { "node": ">=24" },
+  "files": ["src/**", "README.md", "LICENSE", "CONTRIBUTING.md", "SECURITY.md", "CHANGELOG.md", "RELEASE_NOTES-v0.1.0.md", "ROADMAP.md", "CODE_OF_CONDUCT.md", "docs/architecture.md", "docs/qualification.md", "docs/installation.md", "docs/third-party-notices.md", "config/example.json"],
+  "bin": { "localagent": "./src/cli.mjs" },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/archive.mjs && node --check src/cli.mjs && node --check src/config.mjs && node --check src/context-budget.mjs && node --check src/context-manager.mjs && node --check src/core.mjs && node --check src/forge.mjs && node --check src/hardware.mjs && node --check src/history.mjs && node --check src/nexus.mjs && node --check src/onboarding.mjs && node --check src/model-profiles.mjs && node --check src/provider/index.mjs && node --check src/provider/token-accounting.mjs && node --check src/provider/openai-compatible.mjs && node --check src/provider/response-validation.mjs && node --check src/pulse.mjs && node --check src/sentinel.mjs && node --check src/storage-lock.mjs && node --check src/terminal-ui.mjs && node --check src/tools.mjs && node --check src/web-search.mjs"
+  }
+}

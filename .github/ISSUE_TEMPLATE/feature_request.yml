@@ -1,0 +1,19 @@
+name: Feature request
+description: Suggest a scoped improvement
+body:
+  - type: markdown
+    attributes:
+      value: "Do not include credentials, personal data, private paths, or conversation transcripts."
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Include authority, privacy, and data-lifecycle effects.
+    validations:
+      required: true
