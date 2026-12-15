@@ -3,15 +3,12 @@
 This file describes publication and intake gates. It does not announce a
 public release, open contribution intake, or authorize registry publication.
 
-## Before public launch
+## Publication and maintenance
 
 1. Keep branding and non-code artwork out of the public tree until separate
    rights and provenance review is complete. Do not add a README banner or
    social-preview image without that review.
-2. After repository visibility changes to public, enable and verify GitHub
-   private vulnerability reporting before announcing a public release or
-   accepting vulnerability reports. The feature is not enabled by
-   `SECURITY.md` or repository creation.
+2. GitHub private vulnerability reporting is enabled. Verify maintainer notification delivery and monitor incoming reports.
 3. Designate and monitor a conduct-reporting and enforcement route, and
    document a fair review process before opening public contribution intake.
 4. Confirm the repository's release checklist and review the complete staged
