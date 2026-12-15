@@ -28,11 +28,7 @@ individual copyright holder. No copyright-holder line has been invented.
 
 ## Excluded artwork and marks
 
-Branding and other non-code artwork are excluded from this publication tree.
-The Apache license does not grant trademark rights. Do not add logos, banners,
-social-preview artwork, or the historical terminal illustration without
-separate rights and provenance review. The original assets remain outside this
-tree and unchanged, including their embedded provenance metadata.
+The approved AI-assisted, path-only LA vector monogram is displayed as project identification with maintainer authorization. It contains no embedded fonts or external icon assets. Apache-2.0 does not grant trademark rights; no exclusive copyright or trademark protection is asserted for the artwork. Original raster banners and other artwork remain outside the publication tree, with their provenance metadata intact.
 
 No trademark clearance or endorsement permission is claimed. Private vulnerability reporting is enabled; conduct-enforcement arrangements are still pending. see [`SECURITY.md`](../SECURITY.md) and
 [`CODE_OF_CONDUCT.md`](../CODE_OF_CONDUCT.md).
