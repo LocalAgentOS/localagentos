@@ -19,6 +19,22 @@ The goal is an assistant that runs on your hardware, remembers what matters acro
 
 *Augment, not replace.*
 
+## Project vision
+
+LocalAgentOS is an independent open-source project founded and maintained by its creator. Its mission is to make persistent, personalized AI assistants practical and accessible on affordable consumer hardware, without requiring cloud inference or a paid inference API.
+
+The project explores how much useful assistant intelligence can come from a well-designed runtime rather than increasingly large models alone. By separating memory, identity, tool authorization and execution from the model, LocalAgentOS aims to give users greater control over how their assistants operate and evolve.
+
+The first public Developer Preview establishes a working foundation: 57 passing automated regression tests, an independent security review with documented limitations, live qualification with a local 9B model, and continuous integration on GitHub.
+
+Future development will focus on reliability, security, accessibility, broader local model compatibility, better memory and context management, and contributor-friendly development workflows. These are development goals, not claims about features already shipped.
+
+## AI-assisted development
+
+OpenAI Codex has played an instrumental role in implementing, testing, debugging and documenting LocalAgentOS. The project follows a maintainer-directed development process in which AI-assisted changes are reviewed and tested before release, with independent review used for security-sensitive milestones.
+
+Continued access to capable coding assistants would help the maintainer sustain development, improve regression coverage, address security findings, maintain compatibility and make the project more approachable for contributors.
+
 ## Features
 
 <p align="center">
