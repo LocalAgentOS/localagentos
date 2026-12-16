@@ -1,9 +1,6 @@
 <p align="center">
-  <img src="docs/assets/logo.svg" width="130" alt="LocalAgentOS LA monogram">
+  <img src="docs/assets/banner.png" width="100%" alt="LocalAgentOS: Your Hardware. Your Intelligence. Your Control.">
 </p>
-
-<h1 align="center">LocalAgentOS</h1>
-<p align="center"><strong>Your hardware. Your intelligence. Your control.</strong></p>
 <p align="center">A local-first runtime for persistent, personalized AI assistants with governed tools.</p>
 
 ![Developer Preview](https://img.shields.io/badge/version-0.1.0--preview-367BFF)

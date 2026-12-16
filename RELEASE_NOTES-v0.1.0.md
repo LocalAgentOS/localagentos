@@ -34,7 +34,7 @@ files are local plaintext. Workspace secret filtering is heuristic and may
 miss sensitive content. Pulse validates bounded structure and read-back, not
 semantic truth.
 
-The approved standalone LA monogram identifies the project. Apache-2.0
+The approved LocalAgentOS banner identifies the project. Apache-2.0
 does not grant trademark rights. See
 [`docs/third-party-notices.md`](docs/third-party-notices.md) for attribution
 and reporting status.

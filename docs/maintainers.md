@@ -5,7 +5,7 @@ public release, open contribution intake, or authorize registry publication.
 
 ## Publication and maintenance
 
-1. The approved standalone LA vector is authorized for project display. Review provenance and wording before adding other artwork.
+1. The approved LocalAgentOS banner is authorized for project display. Review provenance and wording before adding other artwork.
 2. GitHub private vulnerability reporting is enabled. Verify maintainer notification delivery and monitor incoming reports.
 3. Designate and monitor a conduct-reporting and enforcement route, and
    document a fair review process before opening public contribution intake.
