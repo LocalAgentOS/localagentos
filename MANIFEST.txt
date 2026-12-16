@@ -17,6 +17,9 @@ ROADMAP.md
 SECURITY.md
 config/example.json
 docs/architecture.md
+docs/assets/01-conversation-tools.svg
+docs/assets/02-learning-restart.svg
+docs/assets/03-approved-search.svg
 docs/assets/banner.png
 docs/assets/features.png
 docs/component-inventory.md

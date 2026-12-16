@@ -9,7 +9,7 @@
 ![Platform](https://img.shields.io/badge/qualified-Linux-367BFF)
 [![CI](https://github.com/LocalAgentOS/localagentos/actions/workflows/ci.yml/badge.svg)](https://github.com/LocalAgentOS/localagentos/actions/workflows/ci.yml)
 
-[Quick start](#quick-start) · [Features](#features) · [Architecture](#architecture) · [Roadmap](ROADMAP.md)
+[Quick start](#quick-start) · [Features](#features) · [Demo](#localagentos-in-action) · [Architecture](#architecture) · [Roadmap](ROADMAP.md)
 
 ## More than a model endpoint
 
@@ -48,6 +48,32 @@ The December 15, 2026 live qualification exercised real local inference with Qwe
 | Search an approved synthetic workspace | Retrieved relevant notes and withheld a tested credential-bearing line |
 
 These are summarized live test results, not a simulated terminal screenshot. See the [qualification record](docs/qualification.md) for the evidence, test conditions and limitations.
+
+## LocalAgentOS in action
+
+These demonstrations are sanitized visual renderings of recorded live CLI sessions using a disposable assistant named Atlas, synthetic data and a local llama.cpp endpoint. They are not mock conversations or raw terminal screenshots.
+
+### Conversation and tools
+
+![Atlas answers questions, calculates 37 times 19 as 703 and identifies Linux](docs/assets/01-conversation-tools.svg)
+
+<details>
+<summary><strong>Persistent knowledge and recall after restart</strong></summary>
+
+The operator stages a fact, reviews and confirms it, then starts a fresh CLI process and asks Atlas to recall it.
+
+![Explicit learning, confirmation and recall in separate CLI processes](docs/assets/02-learning-restart.svg)
+
+</details>
+
+<details>
+<summary><strong>Workspace search with visible approval</strong></summary>
+
+The runtime displays the query and workspace scope before asking permission to search. The synthetic local path is redacted in this rendering.
+
+![Workspace search waits for operator approval before Atlas returns the matching note](docs/assets/03-approved-search.svg)
+
+</details>
 
 ## Quick start
 
