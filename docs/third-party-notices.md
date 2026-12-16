@@ -28,7 +28,7 @@ individual copyright holder. No copyright-holder line has been invented.
 
 ## Project artwork and marks
 
-The approved AI-assisted raster banner is displayed as project identification with maintainer authorization. Its edited tagline and spacing are included in this derivative; the original branding package and its provenance metadata are retained separately. Apache-2.0 does not grant trademark rights. No exclusive copyright or trademark protection is asserted for the artwork.
+The approved AI-assisted raster banner and feature graphic are displayed with maintainer authorization. These derivatives include edited typography, spacing and alignment; the original branding package and its provenance metadata are retained separately. Apache-2.0 does not grant trademark rights. No exclusive copyright or trademark protection is asserted for the artwork.
 
-No trademark clearance or endorsement permission is claimed. Private vulnerability reporting is enabled; conduct-enforcement arrangements are still pending. see [`SECURITY.md`](../SECURITY.md) and
+No trademark clearance or endorsement permission is claimed. Private vulnerability reporting is enabled; conduct-enforcement arrangements are still pending. See [`SECURITY.md`](../SECURITY.md) and
 [`CODE_OF_CONDUCT.md`](../CODE_OF_CONDUCT.md).

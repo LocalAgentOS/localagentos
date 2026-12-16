@@ -21,6 +21,10 @@ The goal is an assistant that runs on your hardware, remembers what matters acro
 
 ## Features
 
+<p align="center">
+  <img src="docs/assets/features.png" width="100%" alt="CLI-First · Modular · Governed · Persistent · Local-First · Configurable Models">
+</p>
+
 | Capability | Developer Preview |
 | --- | --- |
 | Local inference | Connect to a loopback OpenAI-compatible inference server. |

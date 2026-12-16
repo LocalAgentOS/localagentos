@@ -18,6 +18,7 @@ SECURITY.md
 config/example.json
 docs/architecture.md
 docs/assets/banner.png
+docs/assets/features.png
 docs/component-inventory.md
 docs/installation.md
 docs/maintainers.md
