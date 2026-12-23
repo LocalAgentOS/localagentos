@@ -51,9 +51,10 @@ history.
   guarantee.
 - Pulse checks bounded result structure and Archive read-back. It does not
   verify factual truth, relevance, or whether a source supports model prose.
-- The only live-qualified model/provider pair is Qwen3.5-9B through llama.cpp.
-  Other provider/model combinations are intended compatibility, not qualified
-  support.
+- The exact packaged v0.1.0 candidate did not receive post-remediation
+  live-inference qualification. Later Stage 2A results apply to an unpublished
+  development candidate only; they do not qualify this release. Other
+  provider/model combinations are not established as qualified support.
 - No arbitrary shell, generic file write, system-control tool, cloud inference
   endpoint, or automatic conversational learning is included.
 

@@ -1,30 +1,29 @@
 # Roadmap
 
-## Implemented in this candidate
+## Implemented in the published v0.1.0 preview
 
-- CLI setup, config inspection, local provider reachability check, and interactive chat.
+- CLI setup, configuration, local provider reachability check, and interactive chat.
 - Native tool calls/results with a bounded continuation loop and persistent session history.
 - Configurable assistant name and personality; local read-only host, calculator, workspace, and confirmed-memory tools.
 - Explicit learning candidate staging and operator review/confirmation.
-- Fixed two-step read-only Forge workspace overview.
-- Optional loopback SearXNG search with exact-query terminal approval and bounded result validation (synthetic response qualified; live service not yet verified).
-- Server-reported llama.cpp identity where available, a clean wordmark, persistent-history awareness, and storage-volume fallback when workspace roots are unavailable.
-- Focused automated tests and a minimal CI workflow.
+- Optional loopback SearXNG search with operator approval (live service not qualified).
+- Focused automated regression tests and a minimal CI workflow.
 
 ## Experimental or limited
 
+- The published v0.1.0 record has 57 passing automated regression tests. The exact packaged release did not receive post-remediation live-inference qualification; December 15 live observations predate remediation.
+- A later unpublished development candidate recorded 59 passing automated tests and 11 of 12 Stage 2A live scenario criteria. Its failed scenario answered the OS correctly without selecting the trusted system-information tool. These results do not qualify v0.1.0.
+- Stage 2B measured the same later candidate's model and engine on an 8 GiB GPU at 2K, 4K, and 8K contexts. The small native-engine benchmark is exploratory and does not qualify application performance or other hardware.
 - Tool result verification is structural and does not establish all factual accuracy.
-- Search integration has not been tested against a live SearXNG instance; approved queries may be processed by external engines under that server's policy.
-- Provider identity beyond the supported llama.cpp `/props` fingerprint may be unavailable. Configured aliases and model-list IDs are not proof of underlying model identity.
-- Installed physical RAM is not available from the current portable probe on all platforms; unknown is reported rather than inferred.
-- Provider compatibility is limited to OpenAI-style chat completions with native function tools.
+- Approved search queries may be processed by external engines under the local SearXNG server's policy.
+- Provider compatibility is limited to the published OpenAI-compatible interface; request-format checks do not establish live support for other model/provider pairs.
 - Workspace search is lexical and shallow; project association is configured by roots rather than a governed project registry.
-- Forge is only a fixed workspace overview, not a general workflow engine.
 - Archive is a plain local JSON file without encryption, full provenance policy, retention management, backup lifecycle, or deletion guarantees.
+- Hardware needs depend on the selected model and inference server. NVIDIA GPUs with 24 GB or more VRAM are the primary research target; 16 GB GPUs, refurbished workstations, and temporary hardware loans are alternatives. These are research priorities, not qualified hardware requirements. See [hardware support and research](docs/hardware-support.md).
 
 ## Planned, not implemented
 
-- Additional provider adapters and model/server compatibility qualification beyond the current OpenAI-compatible interface.
+- Broader provider, model, hardware, and longer-context qualification with more repetitions.
 - Additional local provider adapters with provider-specific compatibility qualification.
 - Project-scoped learning, provenance and retention controls, encrypted storage, and recovery tooling.
 - Reproducible package distribution, signed release artifacts, and formal security review.

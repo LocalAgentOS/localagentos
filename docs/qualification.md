@@ -1,79 +1,92 @@
-# v0.1.0 Developer Preview qualification record
+# LocalAgentOS qualification record
 
-## Scope and environment
+## Candidate boundaries
 
-This record distinguishes the synthetic regression suite from live inference.
-Qualification was performed on Linux with Node.js 24.19.0. macOS and Windows
-remain untested. No package upload or public publication occurred during qualification.
+Three records must be kept distinct: the December 15 pre-remediation live
+observations, the published v0.1.0 Developer Preview, and the later Stage 2A
+and Stage 2B development-candidate research.
 
-On 2026-12-15, the post-remediation candidate was live-qualified using the
-dedicated loopback llama.cpp endpoint `http://127.0.0.1:18084/v1`. The server
-reported the configured alias `local-model`, Qwen3.5-9B Q4_K_M (9,197,093,888
-parameters; Q4_K - Medium), and an 8,192-token context. These observations
-identify the model served by this endpoint; they do not establish its origin
-or provenance. The operator confirmed the private production service was
-stopped before this qualification. No operator assistant data was accessed.
+The [published v0.1.0 release](https://github.com/LocalAgentOS/localagentos/releases/tag/v0.1.0)
+is a fixed source snapshot. Its recorded 57 passing automated tests are an
+offline regression result. The exact packaged release did not receive
+post-remediation live-inference qualification. The December 15 observations
+came from an earlier candidate and do not qualify v0.1.0.
 
-Configuration, Archive, conversation history, and the approved workspace were
-created under a disposable `/tmp` directory with owner-only permissions. The
-workspace contained only synthetic notes, including one synthetic
-credential-bearing line used to exercise withholding. The run made no cloud
-requests and downloaded no models. The endpoint and model were not changed.
+Stages 2A and 2B used unpublished development source commit
+`c45397882eed2ce1eac6d5926b74ba0b26586b56`. Stage 2A exercised the CLI and
+provider flow; Stage 2B measured the same model and engine through llama.cpp's
+native completion endpoint. These later results do not change the release
+qualification status of v0.1.0.
 
-## Live qualification results
+## Stage 2A: development-candidate live qualification
 
-All results below came from genuine LocalAgentOS CLI and provider execution
-against the endpoint above, except where explicitly identified as a direct
-read of the disposable workspace result or persisted local history.
+The candidate used Qwen3.5-9B Q4_K_M through llama.cpp 0.3.0-dev at commit
+`d7bd3bfcad3e29c7e49fd26f38c79ee3e9a3fd6b`.
 
-| Capability | Observed result |
-|---|---|
-| Natural conversation | A fresh greeting received a coherent answer describing the assistant's available bounded capabilities. |
-| Exact llama.cpp token accounting | For the same synthetic prompt, `/apply-template` plus `/tokenize` counted 39 input tokens; llama.cpp reported 39 prompt tokens for the completion. The request returned a 15-token completion. The accounting method was `llama.cpp_apply_template_tokenize`, marked exact. |
-| Calculator execution | The model proposed `calculate` for `37 * 19`; LocalAgentOS returned `703`, and the model completed the answer correctly. |
-| System awareness | Asked for the operating-system name using current system information, the assistant answered `Ubuntu`. A broader question asking for OS and runtime configuration did not return in the initial observation window; that client was interrupted without committing the incomplete turn. The narrower OS check succeeded. |
-| Explicit learning and confirmation | `/learn` staged a synthetic meeting-day fact, `/review` showed it pending, and `/confirm` made it confirmed knowledge. No automatic learning was exercised. |
-| Recall after restart | After closing and starting a new CLI process, startup reported one confirmed memory. A fresh inference recalled that the synthetic meeting was on Thursday. |
-| Approved workspace retrieval | The CLI displayed the canonical synthetic workspace root and exact query `violet harbor`, then waited for approval. After the operator approved, inference summarized the ordinary matching note from `approved-notes.md`. |
-| Credential-line withholding | The live search returned the ordinary note but not the matching synthetic credential-bearing line. A direct read-only invocation of the same registered search against the same disposable workspace reported `omittedResults: 1`; the serialized result contained no credential marker. The credential value is intentionally excluded from this record. |
-| Durable history placeholder | Persisted history contains `Workspace result omitted from durable history.` for the workspace tool result. The raw workspace result and synthetic credential-bearing line are absent. The calculator's paired tool call and result remained in history. |
-| Conversation continuation after tools | The calculator result was followed by a correct natural-language completion. The approved workspace search likewise returned a natural-language completion after its tool execution. Persisted tool-call IDs and results were paired. |
+- Automated regression tests: 59 passed.
+- Live qualification scenarios: 11 of 12 met their criteria.
+- Generation dispatches: 17.
+- Sole failed scenario: the model answered “Ubuntu” correctly but did not
+  select the trusted system-information tool. The scenario required a tool
+  result for grounding, so the answer did not meet its criterion.
 
-The endpoint's `/v1/models` and `/props` responses also confirmed that the
-configured alias was listed, the server identified itself as llama.cpp, the
-reported model was Qwen3.5-9B Q4_K_M, and `n_ctx` was 8192. These checks alone
-are not treated as inference qualification; the successful completions above
-provide the live inference evidence.
+These results apply only to the listed development candidate, model, engine,
+and scenarios. They do not qualify the packaged v0.1.0 release or establish
+broad model compatibility.
 
-## Automated checks
+## Stage 2B: measured local inference baseline
 
-The candidate's synthetic test suite and source syntax check were rerun after
-the live qualification documentation update:
+Stage 2B used the same model and engine on a Ryzen 5 5500 system with 49.3 GB
+RAM and an RTX 2080 SUPER with 8 GiB VRAM. Full GPU offload was observed at
+34/34 layers. Eighteen generations completed with no failed dispatches or
+context truncation.
 
-- `npm test`: 57 tests passed, 0 failed.
-- `npm run check`: passed.
+The table gives two-repeat near-capacity medians. VRAM values are sampled
+peaks.
 
-Fixtures cover workspace containment and filtering, synthetic credential
-formats, response bounds, provider auxiliary endpoints and exact token
-accounting, tool-call validation and pairing, Archive/history validation,
-storage locking, and terminal sanitization. Fixtures do not prove model
-behavior or comprehensive secret detection.
+| Configured context | Sampled peak VRAM | Generation throughput |
+| ---: | ---: | ---: |
+| 2,048 | 5,411 MiB | 65.1 tok/s |
+| 4,096 | 5,475 MiB | 64.4 tok/s |
+| 8,192 | 5,605 MiB | 63.1 tok/s |
 
-## Provider compatibility and limits
+This is a small-sample baseline for this exact model, engine, and hardware. It
+does not establish a general hardware minimum or performance for other
+models, cards, providers, or LocalAgentOS application flows. The benchmark
+used repetitive synthetic prompts and llama.cpp's native endpoint; it
+excludes LocalAgentOS prompt composition, governance, tool routing, Archive,
+and CLI overhead. Two repeats do not establish stable performance, and
+sampled peaks may miss brief VRAM peaks.
 
-Qwen3.5-9B through llama.cpp is the only live-qualified model/provider pair.
-The `generic` profile and other OpenAI-compatible endpoints have request-format
-fixture coverage only. The workspace filters are heuristic: unrecognized
-formats, split values, or secrets without recognizable indicators may pass.
-Model-generated text can repeat any sensitive content that reaches its
-context. Operators should restrict approved roots and treat model context and
-history as sensitive.
+### Stream-token instrumentation caveat
 
-Other known limits remain: Sentinel, Nexus, tools, and storage checks run in
-one trusted Node.js process rather than an OS sandbox; conversation history
-and Archive are local plaintext; atomic replacement does not guarantee
-power-loss durability; Pulse checks bounded structure and Archive read-back,
-not semantic truth. Live SearXNG behavior, macOS, Windows, other providers, and
-other models were not qualified. The operator has authorized Apache-2.0 for
-the software source and documentation. The project uses LocalAgentOS as its
-identity and names no legal entity or individual copyright holder. The qualification candidate excluded branding and non-code artwork; the approved banner was added subsequently. GitHub private vulnerability reporting is now enabled. Conduct-reporting arrangements and verification of report delivery remain pending.
+The first 2K request completed before an instrumentation assertion stopped the
+runner. It was retained and not replayed. Its streamed token-array sum was 68
+and its legacy final `tokens_cached` field was 191, while llama.cpp's final
+timing fields reported `predicted_n=64` and `cache_n=0`. The corrected summary
+uses the final engine timing fields for generated and cached token counts and
+preserves the differing legacy fields for audit. The remaining 17 requests
+used corrected instrumentation.
+
+## Earlier observations and review scope
+
+The December 15 Qwen3.5-9B/llama.cpp observations and their sanitized README
+renderings predate focused remediation. They are historical observations,
+not post-remediation qualification of the v0.1.0 package.
+
+A static security, privacy, and publication review covered an earlier
+pre-release candidate and required remediation before publication. It was not
+a penetration test, security certification, or review of the exact packaged
+v0.1.0 release. The reviewer identity and affiliation were not established,
+so no independent reviewer claim is made.
+
+The runtime uses in-process authorization checks, not an OS sandbox.
+Conversation history and Archive are local plaintext. Workspace sensitive-line
+filtering is heuristic; unrecognized data may reach model context, and model
+output may repeat it into history. Pulse checks bounded result structure and
+Archive read-back, not factual truth or semantic correctness.
+
+As checked on 2026-12-22, GitHub's repository Security page exposed private
+vulnerability reporting; maintainer notification delivery was not
+independently tested. Apache-2.0 applies to the software source and project
+documentation. The trademark does not grant endorsement rights.

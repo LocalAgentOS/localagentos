@@ -21,10 +21,17 @@ knowledge, and bounded tool policy outside the configured model provider.
 
 ## Qualification
 
-The only live-qualified model/provider pair is Qwen3.5-9B Q4_K_M through
-llama.cpp on Linux with Node.js 24. The full live evidence and scope limits are
-in [`docs/qualification.md`](docs/qualification.md). Other providers/models,
-macOS, Windows, and live SearXNG are not qualified.
+The v0.1.0 release record lists 57 passing automated regression tests. These
+are offline checks, not live model qualification. The exact packaged v0.1.0
+candidate did not receive post-remediation live-inference qualification. The
+December 15 live observations came from an earlier, pre-remediation candidate
+and do not qualify this release.
+
+A later development candidate was separately tested in Stage 2A, with 59
+automated tests passed and 11 of 12 live scenario criteria met. That result
+applies only to the later development candidate, not to this release. See
+[`docs/qualification.md`](docs/qualification.md) for candidate-specific
+evidence and scope limits.
 
 ## Important limits
 
